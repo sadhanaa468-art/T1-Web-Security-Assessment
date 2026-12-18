@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield - Security Assessment Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>CyberShield</h2>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/register">Register</a>
+            <a href="/login">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h1>Web Application Security Assessment</h1>
+
+        <p>
+            Welcome to CyberShield Security Assessment Lab.
+            Learn and understand important web application security concepts.
+        </p>
+
+        <div class="card">
+            <h2>Authentication</h2>
+            <p>Examine login and registration security.</p>
+        </div>
+
+        <div class="card">
+            <h2>Input Validation</h2>
+            <p>Understand how applications validate user input.</p>
+        </div>
+
+        <div class="card">
+            <h2>Access Control</h2>
+            <p>Review permissions and protected resources.</p>
+        </div>
+
+        <div style="margin-top: 35px;">
+            <a href="/register">
+                <button>Create Account</button>
+            </a>
+
+            <a href="/login">
+                <button>Login</button>
+            </a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>CyberShield | Educational Security Testing Lab</p>
+    </footer>
+
+</body>
+</html>
